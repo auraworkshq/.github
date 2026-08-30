@@ -12,7 +12,7 @@ nothing. Native Swift and SwiftUI, no third-party libraries, no account, no tele
 brew install --cask ozcberkay/tap/auralyrics
 ```
 
-[Source](https://github.com/auraworkshq/AuraLyrics) · [About](https://auraworks.dev/work/auralyrics) · [Releases](https://github.com/auraworkshq/AuraLyrics/releases)
+[Source](https://github.com/ozcberkay/AuraLyrics) · [About](https://auraworks.dev/work/auralyrics) · [Releases](https://github.com/ozcberkay/AuraLyrics/releases)
 
 ### Elsewhere
 
